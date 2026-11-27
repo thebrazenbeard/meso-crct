@@ -1,4 +1,6 @@
 from meso_crct import (
+import utils.transport
+import utils.session
     AllocationSample,
     AllocationWindow,
     CircuitState,
